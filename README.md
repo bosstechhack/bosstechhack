@@ -1,89 +1,74 @@
 # Hi there, I'm Ashish Ranjan 👋
 
 🎓 **B.Tech Computer Science & Engineering @ IIIT Kottayam (2027)**  
-💻 Software Developer | AI/ML Enthusiast | Competitive Programmer
+💻 **Software Engineer | Backend Systems | Applied AI**
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Computer Science undergraduate at IIIT Kottayam with an interest in building intelligent and scalable systems.
-- 🔬 Former **R&D Intern at Tata Consultancy Services (TCS)**, working on multi-agent systems, LLM evaluation, and MCP-based tool integration.
-- 🤖 Interested in **Machine Learning, Computer Vision, Multimodal AI, and Agentic Systems**.
-- 💻 Experienced in developing full-stack applications, backend services, and AI-powered applications.
-- 🧩 Solved **500+ DSA problems** across LeetCode, Codeforces, and GeeksforGeeks.
-- 🏆 **SIH 2025 National Finalist** and Hackzilla Hackathon Top-3 Finisher.
+<img align="right" width="260" src="./about.svg" alt="An elephant in a cap, working on a laptop">
 
----
+I'm a final-year Computer Science student at IIIT Kottayam, interested in building reliable software systems and solving engineering problems.
 
-## 🛠️ Tech Stack
+I enjoy working across backend engineering and applied AI, with a strong focus on understanding how things work under the hood.
 
-**Languages**
+**🚀 What I'm Working On**
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black"/>
-</p>
+- Building production-oriented backend systems and APIs.
+- Developing practical AI systems using RAG and multi-agent architectures (LangChain, LangGraph).
+- Exploring distributed systems, system design, and cloud infrastructure.
+- Strengthening my core CS: DSA, operating systems, databases, and computer networks.
 
-**AI / Machine Learning**
+Open to **backend and AI engineer roles**.
 
-<p>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCLIP-412991?style=flat"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat"/>
-</p>
-
-**Backend & Databases**
-
-<p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat"/>
-</p>
-
-**Tools & Technologies**
-
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/MCP-333333?style=flat"/>
-</p>
+<br clear="all">
 
 ---
 
 ## 🚩 Featured Projects
 
-### 🔍 [VisionSeek](#) — Multimodal Video Search & Visual Question Answering
-- Built a semantic video retrieval system using OpenCLIP ViT-B/32 and FAISS.
-- Integrated Whisper, temporal retrieval, and visual question answering.
-- Achieved **96% Recall@5** and **0.89 MRR@10** on the evaluation dataset.
+<a href="https://github.com/bosstechhack/secure-api-gateway"><img align="left" width="300" src="./guardgate.svg" alt="GuardGate illustration"></a>
 
-**Tech:** Python, PyTorch, OpenCLIP, FAISS, Whisper, FastAPI, Next.js
+### [GuardGate](https://github.com/bosstechhack/secure-api-gateway)
 
-### 💧 [LeakLens](#) — Water Distribution Network Anomaly Detection
-- Generated 617 labelled hydraulic simulation scenarios across three benchmark networks using EPANET and WNTR.
-- Engineered 14 physics-based features and trained a Random Forest classifier.
-- Achieved **96.7% detection F1-score** and **96.7% Top-1 localization accuracy** on held-out simulated scenarios.
+`Node.js` `Express.js` `Redis` `PostgreSQL` `Docker`
 
-**Tech:** Python, EPANET, WNTR, Scikit-learn, FastAPI, Next.js
+A secure gateway for a backend service and an AI model. It handles login, roles, rate limits and daily token limits, masks common email and phone formats, and switches to a backup model if the main one fails before answering.
 
-### 🤖 [SkillAmigo](#) — AI-Powered Gig Marketplace
-- Developed a full-stack service marketplace supporting service discovery, booking, and reviews.
-- Built a supervisor-led multi-agent system using specialized Query, API, and RAG workers.
-- Integrated Pinecone-based semantic retrieval and conversational context.
+<br clear="all">
 
-**Tech:** Next.js, FastAPI, PostgreSQL, LangChain, Gemini, Pinecone
+<a href="https://github.com/bosstechhack/SkillAmigo"><img align="left" width="300" src="./skillamigo.svg" alt="SkillAmigo illustration"></a>
+
+### [SkillAmigo](https://github.com/bosstechhack/SkillAmigo)
+
+`Next.js` `FastAPI` `PostgreSQL` `LangChain` `Pinecone`
+
+A marketplace for booking local and freelance services. AI agents help users find and book gigs in plain language, and a RAG chatbot answers questions about platform rules.
+
+<br clear="all">
+
+<a href="https://github.com/bosstechhack/water_leak_detection"><img align="left" width="300" src="./leaklens.svg" alt="LeakLens illustration"></a>
+
+### [LeakLens](https://github.com/bosstechhack/water_leak_detection)
+
+`Python` `Scikit-learn` `FastAPI` `Next.js`
+
+Finds leaks in simulated water networks and ranks the most likely locations. It reached a **96.7% F1-score** for detection and **96.7% Top-1** localization accuracy on held-out simulated scenarios.
+
+<br clear="all">
+
+---
+
+## 🛠️ Tech Stack
+
+| Area | What I use |
+|:--|:--|
+| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C"/> |
+| **AI & LLMs** | <img src="https://img.shields.io/badge/LLM_APIs-6E56CF?style=flat" alt="LLM APIs"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain"/> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white" alt="LangGraph"/> <img src="https://img.shields.io/badge/Multi--Agent_Systems-6E56CF?style=flat" alt="Multi-Agent Systems"/> <img src="https://img.shields.io/badge/RAG-6E56CF?style=flat" alt="RAG"/> <img src="https://img.shields.io/badge/MCP-333333?style=flat&logo=modelcontextprotocol&logoColor=white" alt="MCP"/> <img src="https://img.shields.io/badge/LLM_Evaluation-6E56CF?style=flat" alt="LLM Evaluation"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> |
+| **Backend & APIs** | <img src="https://img.shields.io/badge/REST_APIs-0A7E8C?style=flat" alt="REST APIs"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" alt="Express.js"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/JWT_Auth-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT Auth"/> <img src="https://img.shields.io/badge/RBAC-0A7E8C?style=flat" alt="RBAC"/> <img src="https://img.shields.io/badge/Rate_Limiting-0A7E8C?style=flat" alt="Rate Limiting"/> |
+| **Databases** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Pinecone-000000?style=flat" alt="Pinecone"/> |
+| **Tools** | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"/> <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman"/> |
 
 ---
 
@@ -101,7 +86,7 @@
 
 ## 🏆 Achievements
 
-- 🥇 **Smart India Hackathon 2025:** Top 5 National Finalist.
+- 🏅 **Smart India Hackathon (SIH):** National Finalist 2025.
 - 🏆 **Hackzilla Hackathon, IIIT Sonipat:** Top 3 among 80+ teams.
 - 💻 Solved **500+ DSA problems** across LeetCode, Codeforces, and GeeksforGeeks.
 
