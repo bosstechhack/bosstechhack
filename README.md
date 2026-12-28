@@ -94,13 +94,15 @@ Finds leaks in simulated water networks and ranks the most likely locations. It 
 
 ## 🌐 Connect With Me
 
-<p>
-<a href="https://www.linkedin.com/in/ashish-ranjan-5556922a1/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://codeforces.com/profile/hack4040ranjan">
-<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white"/>
-</a>
+<p align="center">
+  <b>Open to internships and full-time roles in Backend and AI Engineering</b>
+</p>
+
+<p align="center">
+  <a href="https://ashish-ranjan-theta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FFB23F?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ashish-ranjan-5556922a1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/hackrankranjan/"><img src="https://img.shields.io/badge/LeetCode-111316?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="mailto:ar404040ranjan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
