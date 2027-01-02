@@ -51,7 +51,9 @@ Finding the right person for a job takes time. SkillAmigo is a marketplace where
 `Python` `Scikit-learn` `FastAPI` `Next.js`
 
 Water leaks are hard to find because other problems, like a pump failure or higher demand, also change the pressure. LeakLens simulates these situations on standard water networks and studies how pressure and flow change. It uses machine learning to decide whether the cause is a leak or something else. If it is a leak, it ranks the most likely locations and shows them on a dashboard map.
+
 <br clear="all">
+
 ---
 
 ## 🛠️ Tech Stack
