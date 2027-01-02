@@ -7,7 +7,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="260" src="./about.svg" alt="An elephant in a cap, working on a laptop">
+
 
 I'm a final-year Computer Science student at IIIT Kottayam, interested in building reliable software systems and solving engineering problems.
 
@@ -34,9 +34,7 @@ Open to **backend and AI engineer roles**.
 
 `Node.js` `Express.js` `Redis` `PostgreSQL` `Docker`
 
-A secure gateway for a backend service and an AI model. It handles login, roles, rate limits and daily token limits, masks common email and phone formats, and switches to a backup model if the main one fails before answering.
-
-<br clear="all">
+AI apps need control over who uses the model, how much they use, and what data they send to it. GuardGate is a secure gateway that sits in front of a backend service and an AI model and handles this in one place. It checks each user's login and role, applies request and daily token limits, and hides common email and phone formats before the model sees them. Answers are streamed live, and a backup model takes over if the main one fails before answering.
 
 <a href="https://github.com/bosstechhack/SkillAmigo"><img align="left" width="300" src="./skillamigo.svg" alt="SkillAmigo illustration"></a>
 
@@ -44,9 +42,7 @@ A secure gateway for a backend service and an AI model. It handles login, roles,
 
 `Next.js` `FastAPI` `PostgreSQL` `LangChain` `Pinecone`
 
-A marketplace for booking local and freelance services. AI agents help users find and book gigs in plain language, and a RAG chatbot answers questions about platform rules.
-
-<br clear="all">
+Finding the right person for a job takes time. SkillAmigo is a marketplace where people offer their skills as services, and others book, review and pay for them with in-app coins. Users can say what they need in plain language, and AI agents find matching services, book them, or split a big task like a wedding into smaller services. A chatbot also answers questions about the platform's rules.
 
 <a href="https://github.com/bosstechhack/water_leak_detection"><img align="left" width="300" src="./leaklens.svg" alt="LeakLens illustration"></a>
 
@@ -54,10 +50,7 @@ A marketplace for booking local and freelance services. AI agents help users fin
 
 `Python` `Scikit-learn` `FastAPI` `Next.js`
 
-Finds leaks in simulated water networks and ranks the most likely locations. It reached a **96.7% F1-score** for detection and **96.7% Top-1** localization accuracy on held-out simulated scenarios.
-
-<br clear="all">
-
+Water leaks are hard to find because other problems, like a pump failure or higher demand, also change the pressure. LeakLens simulates these situations on standard water networks and studies how pressure and flow change. It uses machine learning to decide whether the cause is a leak or something else. If it is a leak, it ranks the most likely locations and shows them on a dashboard map.
 ---
 
 ## 🛠️ Tech Stack
